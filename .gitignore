@@ -1,0 +1,7 @@
+# 排除上傳的檔案
+node_modules/
+*.pyc
+__pycache__/
+.env
+*.log
+.DS_Store*.pyc
